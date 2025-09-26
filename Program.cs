@@ -1,17 +1,23 @@
 ﻿Random random = new();
 
+int wins = 0, losses = 0, ties = 0;
+
 while (true)
 {
+    Console.WriteLine($"Wins: {wins}, Losses: {losses}, Ties: {ties}");
     switch (Play())
     {
         case Result.Win:
             Console.WriteLine("You won!");
+            wins++;
             break;
         case Result.Loss:
             Console.WriteLine("You lost!");
+            losses++;
             break;
         case Result.Tie:
             Console.WriteLine("Tie!");
+            ties++;
             break;
         case Result.BadInput:
             Console.WriteLine("Bad input!");
